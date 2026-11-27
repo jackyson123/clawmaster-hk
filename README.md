@@ -1,6 +1,8 @@
 # 香港夾公仔大師 · ClawMaster HK
 
 > 一部用 Three.js 砌出嚟嘅 3D 物理夾公仔機。十二隻香港主題公仔、三個模式、真嘅鐘擺物理同保夾系統。
+>
+> **▶ 即玩：[clawmaster-hk.vercel.app](https://clawmaster-hk.vercel.app)**
 > A 3D physics claw machine arcade game with twelve Hong Kong themed plushies, built with Next.js 15, React 19, TypeScript, Tailwind CSS and Three.js.
 
 ![ClawMaster HK](docs/desktop.png)
