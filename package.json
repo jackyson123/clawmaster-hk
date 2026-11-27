@@ -1,0 +1,52 @@
+{
+  "name": "clawmaster-hk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "香港夾公仔大師 · ClawMaster HK — a 3D physics claw machine arcade game with Hong Kong themed plushies.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.171.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^22.12.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "@types/three": "0.171.0",
+    "eslint": "9.39.1",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "postcss": "8.5.34"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [
+    "claw-machine",
+    "hong-kong",
+    "threejs",
+    "nextjs",
+    "arcade",
+    "game",
+    "typescript",
+    "tailwindcss"
+  ]
+}
